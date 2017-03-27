@@ -23,3 +23,7 @@ Use [link](https://www.atlantic.net/community/howto/install-java-jre-jdk-on-ubun
 ## Install Docker
 
 Use [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04) to install docker
+
+## Using Selenium Docker
+
+All the instructions can be found [here](https://github.com/SeleniumHQ/docker-selenium)
