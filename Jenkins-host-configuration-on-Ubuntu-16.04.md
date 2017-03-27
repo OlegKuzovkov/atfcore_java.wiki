@@ -22,4 +22,4 @@ Use [link](https://www.atlantic.net/community/howto/install-java-jre-jdk-on-ubun
 
 ## Install Docker
 
-Use [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04) link to install docker
+Use [link](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04) to install docker
