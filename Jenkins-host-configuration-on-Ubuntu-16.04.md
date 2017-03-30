@@ -9,8 +9,7 @@ sudo apt-get install git
 
 1. Follow instruction using [link](https://tecadmin.net/install-jenkins-in-ubuntu/#) to install Jenkins on Ubuntu 16.04
 2. Add Jenkins user to sudo group and specify nopass execution for it using instruction:
-#sudo visudo
-#put "jenkins ALL=(ALL) NOPASSWD: ALL" in the end of the file and save the changes
+execute "sudo visudo", put "jenkins ALL=(ALL) NOPASSWD: ALL" in the end of the file and save the changes
 
 ## Allure installation and configuration
 
