@@ -1,4 +1,4 @@
-# Jenkins host configuration (Ubuntu 14.04)
+# Jenkins host configuration (Ubuntu 16.04)
 
 ## General installations
 
